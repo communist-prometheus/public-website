@@ -1,7 +1,6 @@
 ---
 title: "Журнал «Коммунистический Прометей» №3 - ноябрь 2026"
 lang: en
-image: ./assets/cover.ru.png
 published: false
 publishDate: 2026-12-24
 articles:
