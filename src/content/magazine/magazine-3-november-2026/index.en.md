@@ -1,7 +1,7 @@
 ---
 title: "The magazine «Communist Prometheus» №3 — December 2026"
 lang: en
-published: true
+published: false
 publishDate: 2026-12-24
 articles:
   - international-review-october-2026
