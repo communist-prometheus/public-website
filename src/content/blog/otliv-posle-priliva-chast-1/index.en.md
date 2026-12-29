@@ -1,5 +1,5 @@
 ---
-title: "Ebb Tide After the High Tide: The Labour Movement Between the Two World WarsPart I"
+title: "Ebb Tide After the High Tide: The Labour Movement Between the Two World Wars - Part I"
 lang: en
 publishDate: 2026-11-21
 description: |-
